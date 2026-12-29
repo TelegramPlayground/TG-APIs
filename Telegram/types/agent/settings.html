@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Settings</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link id="style" href="../../css/docs.dark.css" rel="stylesheet">
+    <script>
+    document.getElementById("style").href = "../../css/docs."
+        + (localStorage.getItem("theme") || "light")
+        + ".css";
+    </script>
+    <link href="https://fonts.googleapis.com/css?family=Nunito|Source+Code+Pro"
+          rel="stylesheet">
+</head>
+<body>
+<div id="main_div"><ul class="horizontal"><li><a href="../../index.html">API</a></li><img src="../../img/arrow.svg" alt="/" /><li><a href="../index.html">Types</a></li><img src="../../img/arrow.svg" alt="/" /><li><a href="index.html">Agent</a></li><img src="../../img/arrow.svg" alt="/" /><li><a href="settings.html">Settings</a></li></ul><h1>Settings</h1><h3>Available constructors</h3><p>This type has one constructor available.</p><table><tr><td><a href="../../constructors/agent/settings.html">Settings</a></td></tr></table><h3>Requests returning this type</h3><p>The following 6 requests return this type as a result.</p><table><tr><td><a href="../../methods/agent/get_settings.html">GetSettingsRequest</a></td><td><a href="../../methods/agent/set_model.html">SetModelRequest</a></td></tr><tr><td><a href="../../methods/agent/set_effort.html">SetEffortRequest</a></td><td><a href="../../methods/agent/connect.html">ConnectRequest</a></td></tr><tr><td><a href="../../methods/agent/disconnect.html">DisconnectRequest</a></td><td><a href="../../methods/agent/set_active_provider.html">SetActiveProviderRequest</a></td></tr></table><h3>Requests accepting this type as input</h3><p>No request accepts this type as an input parameter.</p><table></table><h3>Other types containing this type</h3><p>You can find this type as a member of this other type.</p><table><tr><td><a href="../../constructors/update_agent_settings.html">UpdateAgentSettings</a></td></tr></table></div></body></html>
